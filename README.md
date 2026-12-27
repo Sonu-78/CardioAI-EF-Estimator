@@ -339,8 +339,4 @@ Request the dataset from the [official page](https://echonet.github.io/dynamic/)
 3. Gu A, Dao T. [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752). arXiv:2312.00752. 2023.
 4. Tran D, Wang H, Torresani L, et al. [A Closer Look at Spatiotemporal Convolutions for Action Recognition](https://openaccess.thecvf.com/content_cvpr_2018/html/Tran_A_Closer_Look_CVPR_2018_paper.html). CVPR. 2018.
 
-## Author
 
-**Your Name** ([Sonu-78](https://github.com/Sonu-78))
-Your college and department
-Supervisor: Supervisor's name
