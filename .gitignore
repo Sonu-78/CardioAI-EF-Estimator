@@ -1,0 +1,8 @@
+models/*.pt
+test_reference.csv
+*.avi
+*.mp4
+*.mov
+EF_report_*.pdf
+__pycache__/
+.venv/
